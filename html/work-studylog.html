@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="勉強の記録をもとに、AIが「今日やる勉強」を提案してくれる学習記録アプリ">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;600&family=Shippori+Mincho:wght@400;600&family=Yuji+Boku&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="../style.css">
+  <link rel="icon" href="../favicon.svg" type="image/svg+xml">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Study Log AI | Works | 上田 凌雅">
+  <meta property="og:description" content="勉強の記録をもとに、AIが「今日やる勉強」を提案してくれる学習記録アプリ">
+  <meta property="og:url" content="https://ryoga613.github.io/profilePage2/html/work-studylog.html">
+  <meta property="og:image" content="https://ryoga613.github.io/profilePage2/images/bg3.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <title>Study Log AI | Works | 上田 凌雅</title>
+</head>
+
+<body>
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="../index.html">RYOGA UEDA</a>
+      <button class="menu-btn" aria-expanded="false" aria-controls="site-nav" aria-label="メニュー">MENU</button>
+      <nav class="nav" id="site-nav">
+        <a href="../index.html#home">Home</a>
+        <a href="../index.html#works" aria-current="page">Works</a>
+        <a href="../index.html#skills">Skills</a>
+        <a href="../index.html#about">About</a>
+        <a href="../index.html#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+  <main class="wrap">
+    <p class="back-link reveal"><a href="../index.html#works">← Works一覧へ戻る</a></p>
+    <article class="card reveal">
+      <h2>Study Log AI<span class="badge">開発中</span></h2>
+      <p>毎日の勉強時間と内容を記録すると、これまでの記録と目標をもとに、AI（Gemini）が「今日やるとよい勉強」を提案してくれる学習記録アプリ。PHP / Laravel に続いて、Python / Django で開発しています。</p>
+      <dl class="spec">
+        <dt>機能</dt>
+        <dd>勉強記録の登録・編集・削除 / AIによる今日の勉強の提案 / 提案への評価（👍・👎） / 目標・使える時間・アドバイスの口調の設定 / 今日の目標の進捗バー / 連続記録（ストリーク） / 学習カレンダー / 期間別・内容別の分析ページ</dd>
+        <dt>技術</dt>
+        <dd>Python、Django 5.2、PostgreSQL、Google Gen AI SDK（Gemini）、Pydantic、Docker</dd>
+        <dt>担当</dt>
+        <dd>企画・設計・実装（個人開発）</dd>
+      </dl>
+
+      <h3>開発で意識している点</h3>
+      <p>
+        PHP / Laravel で身につけた「作る前に考える」「小さく積み上げる」進め方を、新しい言語でも通用させられるかを試すために作ったアプリです。あわせて、AIを「それっぽい文章を返すだけ」で終わらせず、アプリの機能として使える形に組み込むことに挑戦しました。
+      </p>
+      <ul>
+        <li><strong>AIの返答を「使えるデータ」にする：</strong>Pydanticで返答の形（ひとこと＋今日やる勉強のリスト）を決めて構造化出力させ、「これをやる」ボタンで提案内容をそのまま記録フォームに入力できるようにしました</li>
+        <li><strong>使う人に合わせて提案を変える：</strong>目標や期限、平日・休日に使える時間、苦手なこと、アドバイスの口調（優しめ・ふつう・厳しめ）をプロンプトに反映し、過去の提案への👍/👎も次の提案に活かしています</li>
+        <li><strong>AIを待たせない・止めない：</strong>トップページはAIの返答を待たずに表示し、提案はあとから非同期で読み込むようにしました。作成に失敗したときはログを残し、再試行ボタンを出すようにしています</li>
+        <li><strong>余計なAPI呼び出しをしない：</strong>提案は「ユーザー×日付」の複合ユニーク制約で1日1件に限定し、同じ日に何度開いても二重に作られないようにしています</li>
+        <li><strong>続けたくなる見せ方：</strong>連続記録や学習カレンダー、目標までの進捗バーなど、記録が積み上がっていることが目に見える画面を用意しました</li>
+        <li><strong>テストと開発用データを先に整える：</strong>68件のテストで主な機能を確認し、seed_demo_dataコマンドで動作確認用のデータをすぐ作れるようにしています</li>
+      </ul>
+
+      <div class="card-links">
+        <a class="btn" href="https://github.com/ryoga613/studing-log-app">GitHub</a>
+      </div>
+    </article>
+    <nav class="work-pager reveal" aria-label="作品間の移動">
+      <span></span>
+      <a class="pager-next" href="work-yourgoal.html">Your Goal →</a>
+    </nav>
+    <p class="back-link reveal"><a href="../index.html#works">← Works一覧へ戻る</a></p>
+  </main>
+  <footer class="site-footer">&copy; 2026 Ueda Ryoga</footer>
+  <script src="../script.js" defer></script>
+</body>
+
+</html>

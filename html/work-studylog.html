@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="勉強の記録をもとに、AIが「今日やる勉強」を提案してくれる学習記録アプリ">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;600&family=Shippori+Mincho:wght@400;600&family=Yuji+Boku&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="../style.css">
+  <link rel="icon" href="../favicon.svg" type="image/svg+xml">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Study Log AI | Works | 上田 凌雅">
+  <meta property="og:description" content="勉強の記録をもとに、AIが「今日やる勉強」を提案してくれる学習記録アプリ">
+  <meta property="og:url" content="https://ryoga613.github.io/profilePage2/html/work-studylog.html">
+  <meta property="og:image" content="https://ryoga613.github.io/profilePage2/images/bg3.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <title>Study Log AI | Works | 上田 凌雅</title>
+</head>
+
+<body>
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="../index.html">RYOGA UEDA</a>
+      <button class="menu-btn" aria-expanded="false" aria-controls="site-nav" aria-label="メニュー">MENU</button>
+      <nav class="nav" id="site-nav">
+        <a href="../index.html#home">Home</a>
+        <a href="../index.html#works" aria-current="page">Works</a>
+        <a href="../index.html#skills">Skills</a>
+        <a href="../index.html#about">About</a>
+        <a href="../index.html#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+  <main class="wrap">
+    <p class="back-link reveal"><a href="../index.html#works">← Works一覧へ戻る</a></p>
+    <article class="card reveal">
+      <h2>Study Log AI<span class="badge">開発中</span></h2>
+      <p>毎日の勉強時間と内容を記録すると、これまでの記録と目標をもとに、AI（Gemini）が「今日やるとよい勉強」を提案してくれる学習記録アプリ。PHP / Laravel に続いて、Python / Django で開発しています。</p>
+      <dl class="spec">
+        <dt>機能</dt>
+        <dd>勉強記録の登録・編集・削除 / AIによる今日の勉強の提案 / 提案への評価（👍・👎） / 目標・使える時間・アドバイスの口調の設定 / 今日の目標の進捗バー / 連続記録（ストリーク） / 学習カレンダー / 期間別・内容別の分析ページ</dd>
+        <dt>技術</dt>
+        <dd>Python、Django 5.2、PostgreSQL、Google Gen AI SDK（Gemini）、Pydantic、Docker</dd>
+        <dt>担当</dt>
+        <dd>企画・設計・実装（個人開発）</dd>
+      </dl>
+
+      <div class="card-links">
+        <a class="btn" href="https://github.com/ryoga613/studing-log-app">GitHub</a>
+      </div>
+    </article>
+    <nav class="work-pager reveal" aria-label="作品間の移動">
+      <span></span>
+      <a class="pager-next" href="work-yourgoal.html">Your Goal →</a>
+    </nav>
+    <p class="back-link reveal"><a href="../index.html#works">← Works一覧へ戻る</a></p>
+  </main>
+  <footer class="site-footer">&copy; 2026 Ueda Ryoga</footer>
+  <script src="../script.js" defer></script>
+</body>
+
+</html>
